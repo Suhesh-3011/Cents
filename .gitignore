@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build & Packaged Desktop Binaries
+dist/
+release/
+*.lnk
+
+# Android Gradle build caches & local paths
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

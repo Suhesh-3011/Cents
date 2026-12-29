@@ -1,0 +1,11 @@
+{
+  "appId": "com.cents.expensetracker",
+  "appName": "Cents",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#F4F1EA",
+  "android": {
+    "backgroundColor": "#F4F1EA",
+    "allowMixedContent": true
+  }
+}

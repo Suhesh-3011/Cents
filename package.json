@@ -1,0 +1,39 @@
+{
+  "name": "cents-expense-tracker",
+  "productName": "Cents",
+  "version": "1.0.0",
+  "description": "Cents — Animated Hierarchical Expense, Income & Transfer Desktop App",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev:vite": "vite --port 5179 --strictPort",
+    "dev:electron": "electron .",
+    "build:web": "vite build",
+    "package:win": "npm run build:web && node scripts/package-win.mjs",
+    "mobile:sync": "npm run build:web && npx cap sync android && node scripts/apply-android-icons.mjs",
+    "mobile:serve": "node scripts/serve-mobile.mjs",
+    "start": "npm run build:web && electron ."
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
+    "@fontsource/dm-sans": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "@fontsource/outfit": "^6.0.0",
+    "framer-motion": "^11.15.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "^18.3.6",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.3.1",
+    "rcedit": "^3.1.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
