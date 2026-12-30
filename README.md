@@ -22,10 +22,10 @@
 Double-click `Cents.lnk`, `Launch Cents.cmd`, or `release\Cents-win32-x64\Cents.exe`.
 Local desktop data saves automatically to `%APPDATA%\Cents\cents-ledger-v1.json`.
 
-## 2. Run on Mobile (OPPO A78 5G)
+## 2. Run on Mobile
 
 - **After Pushing to GitHub:** [`.github/workflows/deploy-mobile.yml`](.github/workflows/deploy-mobile.yml) automatically builds **`Cents-Android.apk`** (under **Actions → Artifacts**) and deploys the offline-installable mobile PWA for GitHub Pages.
-- **Over Local Wi-Fi:** Double-click `Open on Phone (Wi-Fi).cmd` (or run `npm run mobile:serve`) and open the printed `http://<your-laptop-ip>:5188` URL in Chrome on your OPPO A78 5G.
+- **Over Local Wi-Fi:** Double-click `Open on Phone (Wi-Fi).cmd` (or run `npm run mobile:serve`) and open the printed `http://<your-laptop-ip>:5188` URL in Chrome on your mobile.
 
 ## Development Scripts
 
