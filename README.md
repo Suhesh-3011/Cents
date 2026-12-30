@@ -1,6 +1,6 @@
 # Cents — Paper & Ink Expense, Investment & Money Flow App (Desktop & Mobile)
 
-**Cents** (`C`) runs both as a **standalone Windows laptop app** (`Cents.exe`) and as a **mobile app on Android (optimized for OPPO A78 5G)** via either an installable offline PWA or a native Capacitor Android `.apk`.
+**Cents** (`C`) runs both as a **standalone Windows laptop app** (`Cents.exe`) and as a **mobile app on Android** via either an installable offline PWA or a native Capacitor Android `.apk`.
 
 ---
 
